@@ -1,6 +1,6 @@
 # endfield-runner
 
-Arknights: Endfield Launcher that doesn't require GRYPHLINK
+CLI launcher for Arknights: Endfield that skips GRYPHLINK
 
 ## How it works
 

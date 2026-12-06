@@ -1,0 +1,22 @@
+[package]
+name = "endfield-runner"
+version = "1.0.0"
+edition = "2024"
+
+[dependencies.windows-sys]
+version = "0.101.0"
+features = [
+    "Win32_Security",
+    "Win32_Storage_FileSystem",
+    "Win32_System_Console",
+    "Win32_System_SystemInformation",
+    "Win32_System_Threading",
+    "Win32_UI_WindowsAndMessaging",
+]
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+panic = "abort"
+strip = true
